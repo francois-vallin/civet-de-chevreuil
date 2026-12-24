@@ -6,7 +6,7 @@ Pour 4 personnes environ • Marinade : 12 à 24 h • Cuisson : 3 h 30 à 5 h 3
 
 **Mode de cuisson :** cuisinière à bois ou foyer au charbon, avec une chauffe stable et un léger frémissement.
 
-## Ingrédients
+# Ingrédients
 
 - 1 kg de chevreuil (épaule ou gigot désossé)
 - 75 cl de vin rouge corsé
@@ -24,7 +24,7 @@ Pour 4 personnes environ • Marinade : 12 à 24 h • Cuisson : 3 h 30 à 5 h 3
 - 6 baies de genièvre
 - Huile d’olive, sel et poivre
 
-## Préparation
+# Préparation
 
 1. Découper le chevreuil en morceaux de 4 à 5 cm. Faire mariner avec le vin, les légumes et les aromates au réfrigérateur pendant 12 à 24 h.
 2. Égoutter et éponger la viande. Filtrer la marinade et réserver les légumes.
@@ -42,6 +42,10 @@ Utiliser du bois sec non traité ou du charbon adapté à la cuisson. Respecter 
 Respecter la chaîne du froid, réaliser la marinade au réfrigérateur et éviter les contaminations croisées entre viande crue et aliments cuits.
 
 ## Techniques communes
+
+Faire mariner au réfrigérateur, dans un récipient alimentaire couvert. Égoutter et éponger la viande avant de la saisir. Réserver la marinade selon la recette et la porter à ébullition avant de poursuivre la cuisson.
+
+Saisir les morceaux par petites fournées dans une cocotte chaude, sans les entasser. Réserver selon la recette.
 
 Maintenir un très léger frémissement, sans ébullition violente. Adapter la durée à la recette et à la tendreté de la viande.
 
