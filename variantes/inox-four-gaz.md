@@ -55,18 +55,22 @@ Filtrer la marinade et réserver les légumes.
 
 ### Préparer la sauce
 
-1. Faire dorer le chevreuil dans l’huile d’olive, puis le réserver.
+1. Chauffer l’huile d’olive. Saisir le chevreuil par petites fournées, sans entasser les morceaux. Réserver la viande.
 1. Faire revenir les légumes et les lardons dans la même cocotte.
 1. Remettre la viande, incorporer la farine, puis le concentré de tomate, le bouillon et la marinade.
 1. Porter à ébullition.
 
 Laisser mijoter à couvert, à très léger frémissement, pendant 3 h 30 à 5 h 30, selon la tendreté de la viande.
 
-1. Faire revenir les champignons au beurre et les incorporer 30 minutes avant la fin de la cuisson.
+1. Faire revenir les champignons séparément au beurre. Les incorporer 30 minutes avant la fin de la cuisson.
 Vérifier que la viande atteint au minimum **71 °C à cœur**, à l’aide d’une sonde au centre des plus gros morceaux. Rectifier l’assaisonnement en fin de cuisson.
 
 ### Précautions sanitaires
 
 Respecter la chaîne du froid, réaliser la marinade au réfrigérateur et éviter les contaminations croisées entre viande crue et aliments cuits.
+
+## Conservation et réchauffage
+
+Répartir rapidement les restes en petites portions dans des récipients propres. Réfrigérer dans les deux heures suivant la cuisson, à 4 °C maximum, et consommer dans les trois jours. Réchauffer uniquement la portion nécessaire jusqu'à ce qu'elle soit bien chaude à cœur (au moins 74 °C). Ne pas laisser refroidir une grande cocotte pendant toute la nuit à température ambiante.
 
 [Consulter les variantes par appareil, énergie et récipient](README.md).
