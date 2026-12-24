@@ -1,4 +1,4 @@
-# Préparation
+## Préparation
 
 1. Découper le chevreuil en morceaux de 4 à 5 cm. Faire mariner avec le vin, les légumes et les aromates au réfrigérateur pendant 12 à 24 h.
 2. Égoutter et éponger la viande. Filtrer la marinade et réserver les légumes.
@@ -12,6 +12,6 @@
 7. Faire revenir les champignons au beurre et les incorporer 30 minutes avant la fin de la cuisson.
 {{ include:securite/temperature-civets.md }}
 
-## Précautions sanitaires
+### Précautions sanitaires
 
 {{ include:securite/hygiene.md }}
