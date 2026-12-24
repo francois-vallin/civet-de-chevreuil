@@ -57,7 +57,7 @@ Filtrer la marinade et réserver les légumes.
 
 1. Chauffer l’huile d’olive. Saisir le chevreuil par petites fournées, sans entasser les morceaux. Réserver la viande.
 1. Faire revenir les légumes et les lardons dans la même cocotte.
-1. Remettre la viande, incorporer la farine, puis le concentré de tomate, le bouillon et la marinade.
+1. Remettre la viande. Incorporer la farine en mélangeant soigneusement. La laisser cuire brièvement sans la brûler avant d'ajouter progressivement le liquide. Ajouter le concentré de tomate, le bouillon et la marinade.
 1. Porter à ébullition.
 
 Laisser mijoter à couvert, à très léger frémissement, pendant 3 h 30 à 5 h 30, selon la tendreté de la viande.
