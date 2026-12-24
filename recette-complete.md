@@ -31,13 +31,14 @@ Pour 4 personnes environ • Marinade : 12 à 24 h • Cuisson : 3 h 30 à 5 h 3
 3. Faire dorer le chevreuil dans l’huile d’olive, puis le réserver.
 4. Faire revenir les légumes et les lardons dans la même cocotte.
 5. Remettre la viande, incorporer la farine, puis le concentré de tomate, le bouillon et la marinade.
-6. Porter à ébullition, couvrir et laisser mijoter à très léger frémissement pendant 3 h 30 à 5 h 30, selon la tendreté de la viande.
+6. Porter à ébullition.
+
+Laisser mijoter à couvert, à très léger frémissement, pendant 3 h 30 à 5 h 30, selon la tendreté de la viande.
+
 7. Faire revenir les champignons au beurre et les incorporer 30 minutes avant la fin de la cuisson.
-8. Vérifier que la viande atteint au minimum **71 °C à cœur**, à l’aide d’une sonde au centre des plus gros morceaux, et rectifier l’assaisonnement.
+Vérifier que la viande atteint au minimum **71 °C à cœur**, à l’aide d’une sonde au centre des plus gros morceaux. Rectifier l’assaisonnement en fin de cuisson.
 
 ## Précautions sanitaires
-
-Utiliser du bois sec non traité ou du charbon adapté à la cuisson. Respecter les consignes du fabricant et ne jamais utiliser un brasero ou barbecue au charbon dans un espace clos.
 
 Respecter la chaîne du froid, réaliser la marinade au réfrigérateur et éviter les contaminations croisées entre viande crue et aliments cuits.
 
@@ -54,5 +55,3 @@ Obtenir des braises stables avant de poser la cocotte. Prévoir une zone chaude 
 Utiliser du bois sec non traité dans un appareil prévu pour cet usage. Stabiliser le foyer et ajuster la chauffe en respectant les consignes du fabricant.
 
 Utiliser du charbon adapté à la cuisson dans un appareil prévu à cet effet. Ne jamais utiliser un barbecue ou brasero au charbon dans un espace clos. Respecter les consignes de ventilation et du fabricant.
-
-Respecter la chaîne du froid et éviter les contaminations croisées. Pour le sanglier, privilégier une viande contrôlée pour les trichines ; la marinade et la congélation domestique ne garantissent pas leur élimination. Vérifier la température à cœur prévue par la recette avec une sonde.
