@@ -62,16 +62,26 @@ Utiliser uniquement le combustible autorisé par le fabricant de l'appareil. Le 
 
 ## Préparation
 
-1. Découper le chevreuil en morceaux de 4 à 5 cm. Faire mariner avec le vin, les légumes et les aromates au réfrigérateur pendant 12 à 24 h.
-2. Égoutter et éponger la viande. Filtrer la marinade et réserver les légumes.
-3. Faire dorer le chevreuil dans l’huile d’olive, puis le réserver.
-4. Faire revenir les légumes et les lardons dans la même cocotte.
-5. Remettre la viande, incorporer la farine, puis le concentré de tomate, le bouillon et la marinade.
-6. Porter à ébullition.
+### Marinade au vin rouge
+
+Découper le chevreuil en morceaux de 4 à 5 cm.
+
+Mettre les morceaux de chevreuil dans un récipient avec le vin rouge, les carottes, les oignons, l’ail et les aromates. Laisser mariner pendant 12 à 24 h.
+
+Préparer la marinade dans un récipient alimentaire non réactif, couvert. Maintenir au réfrigérateur à 4 °C maximum. Égoutter et éponger la viande avant la saisie. Ne jamais réutiliser une marinade ayant touché la viande crue sans la porter à ébullition.
+
+Filtrer la marinade et réserver les légumes.
+
+### Préparer la sauce
+
+1. Faire dorer le chevreuil dans l’huile d’olive, puis le réserver.
+1. Faire revenir les légumes et les lardons dans la même cocotte.
+1. Remettre la viande, incorporer la farine, puis le concentré de tomate, le bouillon et la marinade.
+1. Porter à ébullition.
 
 Laisser mijoter à couvert, à très léger frémissement, pendant 3 h 30 à 5 h 30, selon la tendreté de la viande.
 
-7. Faire revenir les champignons au beurre et les incorporer 30 minutes avant la fin de la cuisson.
+1. Faire revenir les champignons au beurre et les incorporer 30 minutes avant la fin de la cuisson.
 Vérifier que la viande atteint au minimum **71 °C à cœur**, à l’aide d’une sonde au centre des plus gros morceaux. Rectifier l’assaisonnement en fin de cuisson.
 
 ### Précautions sanitaires
