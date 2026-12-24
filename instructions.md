@@ -8,7 +8,7 @@
 
 1. Chauffer l’huile d’olive. {{ include:techniques/saisie-parametree.md }}
 1. Faire revenir les légumes et les lardons dans la même cocotte.
-1. Remettre la viande, incorporer la farine, puis le concentré de tomate, le bouillon et la marinade.
+1. Remettre la viande. {{ include:techniques/liaison-farine.md }} Ajouter le concentré de tomate, le bouillon et la marinade.
 1. Porter à ébullition.
 
 {{ include:techniques/mijotage-civets.md }}
