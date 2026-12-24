@@ -15,3 +15,8 @@
 - 2 feuilles de laurier
 - 6 baies de genièvre
 - Huile d’olive, sel et poivre
+
+## Matériel
+
+- Cocotte en fonte ou récipient inox avec couvercle, selon le mode de cuisson.
+- Couteau, planche, cuillère et sonde de cuisson.
