@@ -1,6 +1,6 @@
 ## Préparation
 
-1. Découper le chevreuil en morceaux de 4 à 5 cm. Faire mariner avec le vin, les légumes et les aromates au réfrigérateur pendant 12 à 24 h.
+1. Découper le chevreuil en morceaux de 4 à 5 cm. Faire mariner avec le vin, les légumes et les aromates au réfrigérateur pendant {{ var:marinade }}.
 2. Égoutter et éponger la viande. Filtrer la marinade et réserver les légumes.
 3. Faire dorer le chevreuil dans l’huile d’olive, puis le réserver.
 4. Faire revenir les légumes et les lardons dans la même cocotte.
