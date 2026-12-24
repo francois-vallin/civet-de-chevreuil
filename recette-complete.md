@@ -77,3 +77,5 @@ Vérifier que la viande atteint au minimum **71 °C à cœur**, à l’aide d’
 ### Précautions sanitaires
 
 Respecter la chaîne du froid, réaliser la marinade au réfrigérateur et éviter les contaminations croisées entre viande crue et aliments cuits.
+
+[Consulter les variantes par appareil, énergie et récipient](variantes/README.md).
