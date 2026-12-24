@@ -2,7 +2,7 @@
 
 **Version 1.1.0**
 
-**Portions :** 4 environ personnes
+**Portions :** environ 4 personnes
 
 **Marinade :** 12 à 24 h · **Cuisson :** 3 h 30 à 5 h 30 · **Repos :** Non précisé
 

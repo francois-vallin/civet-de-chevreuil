@@ -2,7 +2,7 @@
 
 **Version 1.1.0**
 
-**Portions :** 4 environ personnes
+**Portions :** environ 4 personnes
 
 **Marinade :** 12 à 24 h · **Cuisson :** 3 h 30 à 5 h 30 · **Repos :** Non précisé
 
@@ -26,7 +26,7 @@
 
 ## Matériel
 
-- Cocotte en fonte ou récipient inox avec couvercle, selon le mode de cuisson.
+- Récipient inox avec couvercle adapté à l'appareil.
 - Couteau, planche, cuillère et sonde de cuisson.
 
 ## Mode de cuisson choisi
@@ -59,4 +59,4 @@ Vérifier que la viande atteint au minimum **71 °C à cœur**, à l’aide d’
 
 Respecter la chaîne du froid, réaliser la marinade au réfrigérateur et éviter les contaminations croisées entre viande crue et aliments cuits.
 
-[Consulter les variantes par appareil, énergie et récipient](variantes/README.md).
+[Consulter les variantes par appareil, énergie et récipient](README.md).
